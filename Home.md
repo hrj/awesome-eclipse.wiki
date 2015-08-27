@@ -1,6 +1,4 @@
-Welcome to the awesome-eclipse wiki!
-
-A quick section Java static analysers.
+This is not directly related to eclipse. Just putting it down here to avoid creating a new project/wiki.
 
 :star: :star: :star:  means : Recently updated, well documented, liberal license, etc.
 
