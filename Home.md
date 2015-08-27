@@ -7,7 +7,7 @@ A quick section Java static analysers.
 # Java static analysis
 
 ## Frameworks
-(projects on which analysers are built)
+(base on which analysers are built)
 
 ### [OPAL](http://www.opal-project.de/)
 
@@ -22,6 +22,8 @@ BugPicker analyzes the control- and data-flow of applications to identify code i
 
 IteRace is a static race detection tool, described in [this paper](http://publish.illinois.edu/cos/files/2013/08/IteRace-ISSTA-13.pdf).
 > Seems better than JChord, with far fewer false positives. See comparison in the paper.
+
+### [Hopper](https://github.com/cuplv/hopper) :star: :star: :star:
 
 ### [Chord](http://www.cc.gatech.edu/~naik/chord.html) :star: :star:
 > Tends to output many false positives (several tens of thousands, where IteRace only emits one or two)
