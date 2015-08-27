@@ -45,6 +45,9 @@ Inconsistent code detection.
 ### [Jayhorn](https://github.com/jayhorn/jayhorn)
 (not much info available)
 
+### [Keytool](http://www.key-project.org/)
+> This was the tool used to find a bug in TimSort in Java and Python. 
+
 ## Android specific analysers
 
 ### [Droidel](https://github.com/cuplv/droidel)
