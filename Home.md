@@ -38,6 +38,15 @@ JOANA analyses Java programs for security leaks (Information Flow Control, IFC).
 ### [KeshMesh](http://keshmesh.cs.illinois.edu/) :star: :star:
 > Good but is not actively maintained right now.
 
+### [Joogie](https://code.google.com/p/joogie/)
+Infeasible code detection.
+
+### [Boogie](http://martinschaef.github.io/bixie/)
+Inconsistent code detection.
+
+### [Jayhorn](https://github.com/jayhorn/jayhorn)
+(not much info available)
+
 ## Android specific analysers
 
 ### [Droidel](https://github.com/cuplv/droidel)
