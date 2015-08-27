@@ -38,3 +38,9 @@ JOANA analyses Java programs for security leaks (Information Flow Control, IFC).
 ## Android specific analysers
 
 ### [Droidel](https://github.com/cuplv/droidel)
+
+## Others
+
+### [AJ](https://www.cs.purdue.edu/sss/projects/aj/)
+Data centric concurrency control.
+> Can't find an executable. Perhaps not public domain.
