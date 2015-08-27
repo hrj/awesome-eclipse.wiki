@@ -4,8 +4,19 @@ A quick section Java static analysers.
 
 :star: :star: :star:  means : Recently updated, well documented, liberal license, etc.
 
+# Java static analysis
 
-## Java static analysers
+## Frameworks
+(projects on which analysers are built)
+
+### [OPAL](http://www.opal-project.de/)
+
+### WALA
+
+## Analysers
+
+### [Bug picker](http://www.opal-project.de/tools/bugpicker/)  :star: :star: :star:
+BugPicker analyzes the control- and data-flow of applications to identify code issues that affect overall quality of the software.
 
 ### [IteRace](https://github.com/cos/IteRace) :star: :star: :star:
 
