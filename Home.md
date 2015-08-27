@@ -52,3 +52,6 @@ An automatic inference of required AJ annotations is available with [this tool](
 ### [JCute](http://osl.cs.illinois.edu/software/jcute/index.html)
 The Java Concolic Unit Testing Engine (jCUTE) automatically generates unit tests for Java programs. jCUTE is able to generate test cases that execute many different execution paths in real Java programs.
 > Not public domain, but free for non-commerical use.
+
+### [LCT](http://www.researchgate.net/profile/Keijo_Heljanko/publication/228753602_LCT_An_Open_Source_Concolic_Testing_Tool_for_Java_Programs/links/02e7e515df60cb2e5c000000.pdf)
+Open source concolic testing tool.
