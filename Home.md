@@ -32,6 +32,9 @@ IteRace is a static race detection tool, described in [this paper](http://publis
 ### [JOANA](http://pp.ipd.kit.edu/projects/joana/) :star: :star: :star:
 JOANA analyses Java programs for security leaks (Information Flow Control, IFC). It guarantees to find all violations of integrity or confidentiality – that is, all leaks which result from illegal information flow within a program.
 
+### [KeshMesh](http://keshmesh.cs.illinois.edu/) :star: :star:
+Good but is not actively maintained right now.
+
 ## Android specific analysers
 
 ### [Droidel](https://github.com/cuplv/droidel)
