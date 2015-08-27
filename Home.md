@@ -42,5 +42,10 @@ JOANA analyses Java programs for security leaks (Information Flow Control, IFC).
 ## Others
 
 ### [AJ](https://www.cs.purdue.edu/sss/projects/aj/)
-Data centric concurrency control.
+Data centric concurrency control. Requires modifying the Java source that needs to be then translated to pure Java.
 > Can't find an executable. Perhaps not public domain.
+An automatic inference of required AJ annotations is available with [this tool](https://github.com/osl/atomic-set-inference).
+
+### [JCute](http://osl.cs.illinois.edu/software/jcute/index.html)
+The Java Concolic Unit Testing Engine (jCUTE) automatically generates unit tests for Java programs. jCUTE is able to generate test cases that execute many different execution paths in real Java programs.
+> Not public domain, but free for non-commerical use.
