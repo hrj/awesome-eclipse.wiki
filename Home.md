@@ -39,7 +39,7 @@ JOANA analyses Java programs for security leaks (Information Flow Control, IFC).
 ### [Joogie](https://code.google.com/p/joogie/)
 Infeasible code detection.
 
-### [Boogie](http://martinschaef.github.io/bixie/)
+### [Bixie](http://martinschaef.github.io/bixie/)
 Inconsistent code detection.
 
 ### [Jayhorn](https://github.com/jayhorn/jayhorn)
