@@ -11,7 +11,7 @@ A quick section Java static analysers.
 
 ### [OPAL](http://www.opal-project.de/)
 
-### WALA
+### [WALA](https://github.com/wala/WALA)
 
 ## Analysers
 
