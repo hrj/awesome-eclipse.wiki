@@ -13,6 +13,9 @@ A quick section Java static analysers.
 
 ### [WALA](https://github.com/wala/WALA)
 
+### [JPF](http://babelfish.arc.nasa.gov/trac/jpf)
+A framework for building model checkers, and some readily available checkers.
+
 ## Analysers
 
 ### [Bug picker](http://www.opal-project.de/tools/bugpicker/)  :star: :star: :star:
