@@ -65,3 +65,6 @@ The Java Concolic Unit Testing Engine (jCUTE) automatically generates unit tests
 
 ### [LCT](http://www.researchgate.net/profile/Keijo_Heljanko/publication/228753602_LCT_An_Open_Source_Concolic_Testing_Tool_for_Java_Programs/links/02e7e515df60cb2e5c000000.pdf)
 Open source concolic testing tool.
+
+### [Rise4Fun](http://rise4fun.com/)
+Collection of various verification tools, formal languages etc. 
