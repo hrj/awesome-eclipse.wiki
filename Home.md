@@ -5,12 +5,17 @@ A quick section Java static analysers.
 :star: :star: :star:  means : Recently updated, well documented, liberal license, etc.
 
 
-# Java static analysers
+## Java static analysers
 
-## [IteRace](https://github.com/cos/IteRace) :star: :star: :star:
+### [IteRace](https://github.com/cos/IteRace) :star: :star: :star:
 
 IteRace is a static race detection tool, described in [this paper](http://publish.illinois.edu/cos/files/2013/08/IteRace-ISSTA-13.pdf).
 > Seems better than JChord, with far fewer false positives. See comparison in the paper.
 
-## [Chord](http://www.cc.gatech.edu/~naik/chord.html) :star: :star:
+### [Chord](http://www.cc.gatech.edu/~naik/chord.html) :star: :star:
 > Tends to output many false positives (several tens of thousands, where IteRace only emits one or two)
+> On the plus side, it is a framework to write custom analyses, and has an active [discussion group](https://groups.google.com/forum/#!forum/chord-discuss)
+
+## Android specific analysers
+
+### [Droidel](https://github.com/cuplv/droidel)
