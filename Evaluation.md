@@ -1,0 +1,21 @@
+(Plugins that I need to evaluate further)
+
+* https://github.com/yannicklerestif/meta-pojos
+
+* http://www.jidebug.com/
+
+* http://marketplace.eclipse.org/content/sourcecode-visualizer
+
+* http://www.architexa.com/
+
+* http://tirthalpatel.blogspot.in/2014/07/java-reverse-engineering-and-diagramming-tools.html
+
+* http://www.modelgoon.org/?page_id=38
+
+* http://ssvchecker.sourceforge.net/
+
+* http://www.contemplateltd.com/threadsafe
+
+* http://xray.inf.usi.ch/xray.php
+
+* http://stan4j.com/
