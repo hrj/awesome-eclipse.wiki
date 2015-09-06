@@ -1,5 +1,7 @@
 (Plugins that I need to evaluate further)
 
+* https://github.com/tsantalis/JDeodorant
+
 * https://github.com/yannicklerestif/meta-pojos
 
 * http://www.jidebug.com/
