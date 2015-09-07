@@ -36,3 +36,5 @@
 * https://code.google.com/a/eclipselabs.org/p/debugvisualisation/
 
 * http://andrei.gmxhome.de/skins/index.html
+
+* https://github.com/heeckhau/mousefeed
