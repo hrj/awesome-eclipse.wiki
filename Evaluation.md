@@ -1,9 +1,12 @@
-(Plugins that I need to evaluate further)
+(Quick list of plugins that I need to evaluate further)
+
+### Debugging
 
 * http://www.cse.buffalo.edu/jive/
 
 * https://github.com/iloveeclipse/datahierarchy
 
+### Other
 * https://github.com/tsantalis/JDeodorant
 
 * https://github.com/yannicklerestif/meta-pojos
@@ -25,6 +28,8 @@
 * http://xray.inf.usi.ch/xray.php
 
 * http://stan4j.com/
+
+* http://andrei.gmxhome.de/jdepend4eclipse/index.html
 
 ### Not updated recently
 
