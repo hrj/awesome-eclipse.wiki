@@ -21,3 +21,7 @@
 * http://xray.inf.usi.ch/xray.php
 
 * http://stan4j.com/
+
+### Not updated recently
+
+* https://code.google.com/a/eclipselabs.org/p/debugvisualisation/
