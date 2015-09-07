@@ -34,3 +34,5 @@
 ### Not updated recently
 
 * https://code.google.com/a/eclipselabs.org/p/debugvisualisation/
+
+* http://andrei.gmxhome.de/skins/index.html
