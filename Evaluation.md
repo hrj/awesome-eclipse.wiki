@@ -1,5 +1,7 @@
 (Plugins that I need to evaluate further)
 
+* http://www.cse.buffalo.edu/jive/
+
 * https://github.com/tsantalis/JDeodorant
 
 * https://github.com/yannicklerestif/meta-pojos
