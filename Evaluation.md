@@ -2,6 +2,8 @@
 
 * http://www.cse.buffalo.edu/jive/
 
+* https://github.com/iloveeclipse/datahierarchy
+
 * https://github.com/tsantalis/JDeodorant
 
 * https://github.com/yannicklerestif/meta-pojos
