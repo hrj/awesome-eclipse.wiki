@@ -6,6 +6,8 @@
 
 * https://github.com/iloveeclipse/datahierarchy
 
+* http://scg.unibe.ch/wiki/projects/DoodleDebug
+
 ### Other
 * https://github.com/tsantalis/JDeodorant
 
